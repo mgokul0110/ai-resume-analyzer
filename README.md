@@ -55,4 +55,4 @@ An AI-inspired Resume Analyzer web application that evaluates resumes using ATS-
 - Advanced Keyword Matching
 
 ## Live Demo
-warm-bubblegum-e2961b.netlify.app
+[warm-bubblegum-e2961b.netlify.app](https://warm-bubblegum-e2961b.netlify.app/)
